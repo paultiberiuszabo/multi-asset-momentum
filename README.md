@@ -18,11 +18,15 @@ If you buy what has been rising and short what has been falling, across stocks, 
 
 1. **Signal.** At each month-end $t$, take the sign of the past 1-, 3- and 12-month returns of ETF $i$ and average them. The result runs from −1 (all down, short) to +1 (all up, long).
 
-$$s_{i,t} = \frac{1}{3}\sum_{k \in \{1,3,12\}} \text{sign}\left(\frac{P_{i,t}}{P_{i,t-k}} - 1\right)$$
+```math
+s_{i,t} = \frac{1}{3}\sum_{k \in \{1,3,12\}} \text{sign}\left(\frac{P_{i,t}}{P_{i,t-k}} - 1\right)
+```
 
 2. **Inverse-volatility sizing.** Divide by each ETF's volatility over the last 60 trading days, so calm assets get larger positions and no single ETF dominates the risk.
 
-$$w_{i,t} \propto \frac{s_{i,t}}{\sigma_{i,t}}$$
+```math
+w_{i,t} \propto \frac{s_{i,t}}{\sigma_{i,t}}
+```
 
 3. **Volatility target.** Scale all weights so the estimated portfolio volatility $\sqrt{w^\top \Sigma_t w}$ is 10% a year. $\Sigma_t$ is the covariance of the same 60 days.
 4. **Leverage cap.** If the absolute weights add up to more than 3, shrink them to 3. This happened in 8% of months.
