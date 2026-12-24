@@ -1,0 +1,17 @@
+,value
+first signal,2007-02-28
+first signal with all 9 ETFs,2008-03-31
+first return,2007-03-02
+last return,2026-12-23
+average gross exposure,1.7991828806537757
+share of months at 3x cap,0.07563025210084033
+average net exposure,0.639923320705279
+turnover per year,19.04094514009551
+correlation with SPY,-0.041415672894739144
+Sharpe if traded at the signal's own close,0.5572251116740702
+Sharpe with T-bill financing,0.4467104135028997
+annual return with T-bill financing,0.04607206904138206
+bootstrap block length (days),2.7630104001334423
+bootstrap Sharpe 2.5%,-0.010009133809378476
+bootstrap Sharpe 97.5%,0.8526153981118559
+p-value vs no skill,0.0262
